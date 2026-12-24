@@ -1,0 +1,33 @@
+{
+    "expo":  {
+                 "name":  "FlowText AI",
+                 "slug":  "flowtext-ai",
+                 "scheme":  "flowtextai",
+                 "version":  "1.0.0",
+                 "orientation":  "portrait",
+                 "userInterfaceStyle":  "dark",
+                 "plugins":  [
+                                 [
+                                     "expo-audio",
+                                     {
+                                         "microphonePermission":  "Allow FlowText AI to record audio for transcription.",
+                                         "recordAudioAndroid":  true,
+                                         "enableBackgroundRecording":  false
+                                     }
+                                 ]
+                             ],
+                 "web":  {
+
+                         },
+                 "android":  {
+                                 "package":  "com.flowtextai.app",
+                                 "permissions":  [
+                                                     "RECORD_AUDIO"
+                                                 ]
+                             },
+                 "ios":  {
+                             "bundleIdentifier":  "com.flowtextai.app",
+                             "supportsTablet":  true
+                         }
+             }
+}

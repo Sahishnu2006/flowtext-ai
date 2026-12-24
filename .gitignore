@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+.env
+.env.*.local
+backend/.env
+backend/node_modules/
+backend/storage/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+npm-debug.log*
